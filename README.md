@@ -1,4 +1,4 @@
-# 🎬 Movie Recommendation System (Mini Project)
+# 🎬 Movie Recommendation System 
 
 Content-based, similarity-driven recommender using **TF-IDF + cosine similarity**.
 
